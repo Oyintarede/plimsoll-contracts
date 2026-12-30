@@ -1154,7 +1154,9 @@ Errors (`LedgerError`): `NotAStellarAsset = 1`, `AlreadyListed = 2`,
 `UriTooShort = 25`, `InvalidHash = 26`, `AliasCycle = 27`,
 `AliasMaxDepthExceeded = 28`, `NoPreviousReport = 29`,
 `InvalidFeedKey = 30`, `RateLimited = 31`, `EmptyBatch = 32`,
-`InvalidCoverageTarget = 33`.
+`CoverageAboveCeiling = 33`, `GroupNotFound = 34`, `GroupAlreadyExists = 35`,
+`AlreadyGroupMember = 36`, `NotGroupMember = 37`,
+`CoverageWindowTooShort = 38`, `InvalidCoverageTarget = 39`.
 
 Causes, remedies and the order they are checked in: [ERRORS.md](ERRORS.md#ledgererror).
 
